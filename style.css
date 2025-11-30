@@ -1,0 +1,320 @@
+/* -------------------------------------------------------
+   GLOBAL
+---------------------------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* -------------------------------------------------------
+   HEADER
+---------------------------------------------------------*/
+header {
+    background: #1f8ef1;
+    color: white;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+.search-bar {
+    display: flex;
+    margin: 10px 0;
+}
+
+.search-bar input {
+    padding: 10px;
+    border: none;
+    border-radius: 6px 0 0 6px;
+    width: 200px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 10px 14px;
+    border: none;
+    background: #1669c1;
+    color: white;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+}
+
+.cart-info {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* -------------------------------------------------------
+   PRODUCTS LIST
+---------------------------------------------------------*/
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    padding: 25px;
+}
+
+.product-card {
+    background: white;
+    width: 230px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    text-align: center;
+    transition: transform .2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+}
+
+.btn-view {
+    margin-top: 10px;
+    background: #444;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.add-form {
+    margin-top: 8px;
+}
+
+.add-form input {
+    width: 60px;
+    padding: 5px;
+    margin-right: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.btn-add {
+    background: #1f8ef1;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* -------------------------------------------------------
+   CART
+---------------------------------------------------------*/
+.cart {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+.cart h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    background: #f7f7f7;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.remove-btn {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.clear-btn {
+    background: #777;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-checkout {
+    background: green;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* -------------------------------------------------------
+   MODAL (Details produit)
+---------------------------------------------------------*/
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 9999;
+}
+
+.modal.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: white;
+    width: 380px;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    animation: fadeIn .25s ease-out;
+}
+
+.modal-content h2 {
+    margin-bottom: 10px;
+}
+
+.modal-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.modal-price {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-add-modal {
+    background: #1f8ef1;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.close-btn {
+    margin-top: 12px;
+    padding: 10px 18px;
+    background: #e63946;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.user-box {
+    color: white;
+    font-size: 15px;
+}
+
+.logout-btn {
+    color: rgb(255, 60, 0);
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.logout-btn:hover {
+    text-decoration: underline;
+}
+.login-btn {
+    color: rgb(0, 64, 255);
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.login-btn:hover {
+    text-decoration: underline;
+}
+.register-btn {
+    color: rgb(0, 30, 255);
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.register-btn:hover {
+    text-decoration: underline;
+}
+
+/* animation */
+@keyframes fadeIn {
+    from { transform: scale(.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* -------------------------------------------------------
+   RESPONSIVE
+---------------------------------------------------------*/
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-bar input {
+        width: 150px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cart {
+        width: 90%;
+    }
+}
